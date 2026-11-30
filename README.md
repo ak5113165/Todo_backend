@@ -31,9 +31,13 @@ You need MongoDB running locally (`mongodb://127.0.0.1:27017`) or a MongoDB Atla
 | DELETE | `/:id`              | Delete todo |
 | DELETE | `/completed`        | Delete all completed todos |
 
+## Live URL
+Base URL: `https://todo-backend-xfll.onrender.com/api/todos`
+(local: `http://localhost:5000/api/todos`)
+
 ## Example
 ```bash
-curl -X POST http://localhost:5000/api/todos \
+curl -X POST https://todo-backend-xfll.onrender.com/api/todos \
   -H "Content-Type: application/json" \
   -d '{"title":"Buy milk","priority":"high","dueDate":"2026-12-05"}'
 ```
